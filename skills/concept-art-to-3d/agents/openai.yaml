@@ -1,0 +1,4 @@
+interface:
+  display_name: "原画到 3D 模型"
+  short_description: "从原画校准正交三视图，制作低面模型、复用图集并验证导出资产"
+  default_prompt: "用 $concept-art-to-3d 将这张建筑原画制成可编辑的低面模型，先审查三视图与遮挡，再完成建模、贴图和导出复验。"
