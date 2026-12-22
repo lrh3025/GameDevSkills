@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D 角色工作流"
+  short_description: "从原画、三视图和分件建模到骨骼蒙皮、动作录像与导出复验"
+  default_prompt: "使用 $character-workflow，根据现有角色资料完成我指定的制作或修订阶段，并提供相应的检查结果。"

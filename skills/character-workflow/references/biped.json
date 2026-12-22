@@ -1,0 +1,9 @@
+{
+  "forward": "-Y",
+  "pelvis": "pelvis",
+  "shoulders": ["upper_arm.L", "upper_arm.R"],
+  "legs": {
+    "L": {"hip": "thigh.L", "knee": "shin.L", "ankle": "foot.L", "wrist": "hand.L", "sole": "Sole.L", "flat": 3},
+    "R": {"hip": "thigh.R", "knee": "shin.R", "ankle": "foot.R", "wrist": "hand.R", "sole": "Sole.R", "flat": 13}
+  }
+}
